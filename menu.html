@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | The Curious Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<a href="https://wa.me/923371248003?text=Hello%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" class="wa-float">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<nav class="navbar">
+  <div class="nav-logo">
+    <img src="logo.jpg" alt="The Curious Restaurant" />
+    <div class="nav-logo-text"><strong>The Curious</strong><span>Restaurant</span></div>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a>
+  </div>
+  <a href="contact.html" class="btn btn-outline nav-reserve" style="font-size:10px;padding:10px 24px">Reserve a Table</a>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-gold">Reserve a Table</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="menu-page-header">
+  <div class="container">
+    <span class="eyebrow">The Way You Love It</span>
+    <div class="gold-rule" style="justify-content:center;max-width:300px;margin:0 auto 24px"><span>&#10022;</span></div>
+    <h1 class="section-title">Our <em>Menu</em></h1>
+    <p class="section-sub" style="margin:0 auto;text-align:center">Crafted with passion by Chef Shahla Shahid — a journey through Pakistani, Chinese, Continental and Fast Food cuisine.</p>
+  </div>
+</section>
+
+<!-- MENU CONTENT -->
+<section class="section" style="background:var(--black-2)">
+  <div class="container">
+
+    <!-- Tabs -->
+    <div class="menu-tabs">
+      <button class="menu-tab active" data-target="starters">Starters</button>
+      <button class="menu-tab" data-target="burgers">Burgers</button>
+      <button class="menu-tab" data-target="fastfood">Fast Food</button>
+      <button class="menu-tab" data-target="pakistani">Pakistani</button>
+      <button class="menu-tab" data-target="chinese">Chinese</button>
+      <button class="menu-tab" data-target="continental">Continental</button>
+      <button class="menu-tab" data-target="specials">Chef's Specials</button>
+      <button class="menu-tab" data-target="drinks">Drinks</button>
+    </div>
+
+    <!-- STARTERS -->
+    <div class="menu-section active" id="starters">
+      <div class="menu-section-title">Flavourful Beginnings</div>
+      <div class="menu-section-subtitle">Soups, Rolls & Appetizers</div>
+      <div class="menu-grid">
+        <div>
+          <div class="menu-category-label">Soups</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chicken Corn Soup</div><div class="menu-item-desc">Single / Sharing</div></div><div class="menu-item-price">Rs. 350 / 1,200</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chicken Hot & Sour Soup</div><div class="menu-item-desc">Single / Sharing</div></div><div class="menu-item-price">Rs. 400 / 1,300</div></div>
+
+          <div class="menu-category-label" style="margin-top:36px">Rolls</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chimmi Chaangas</div></div><div class="menu-item-price">Rs. 500</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Zingo Roll</div></div><div class="menu-item-price">Rs. 350</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Galawati Roll</div></div><div class="menu-item-price">Rs. 360</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">The Curious Special Anat Roll</div></div><div class="menu-item-price">Rs. 1,050</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chicken Chutney Roll</div></div><div class="menu-item-price">Rs. 350</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chicken Mayo Roll</div></div><div class="menu-item-price">Rs. 350</div></div>
+        </div>
+        <div>
+          <div class="menu-category-label">Appetizers</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Plain Fries</div></div><div class="menu-item-price">Rs. 300</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Salt & Pepper Fries</div></div><div class="menu-item-price">Rs. 320</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Masala Fries</div></div><div class="menu-item-price">Rs. 350</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Pizza Fries</div><div class="menu-item-desc">Single / Sharing</div></div><div class="menu-item-price">Rs. 450 / 900</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">The Curious Special Loaded Fries</div></div><div class="menu-item-price">Rs. 1,000</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Buffalo Wings</div></div><div class="menu-item-price">Rs. 1,050</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Sticky Korean Wings</div></div><div class="menu-item-price">Rs. 1,050</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Dhaka Chicken with Fries</div></div><div class="menu-item-price">Rs. 1,150</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Flavour Bomb Chicken</div><div class="menu-item-desc">Crispy chicken coated in chili, garlic and vinegar sauce</div></div><div class="menu-item-price">Rs. 1,200</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Crunch Me On...</div><div class="menu-item-desc">Spicy chicken tenders in crunchy batter, served with fries</div></div><div class="menu-item-price">Rs. 1,250</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BURGERS -->
+    <div class="menu-section" id="burgers">
+      <div class="menu-section-title">Hearty Bites</div>
+      <div class="menu-section-subtitle">Chicken & Beef Burgers</div>
+      <div class="menu-grid">
+        <div>
+          <div class="menu-category-label">Chicken Burgers</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">London Smack</div><div class="menu-item-desc">Chicken zinger, crispy iceberg, spicy kick sauce on toasted bun</div></div><div class="menu-item-price">Rs. 590</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Vegas Wacky</div><div class="menu-item-desc">Crispy fillet, jalapenos, dripping cheese, fresh olives and iceberg</div></div><div class="menu-item-price">Rs. 830</div></div>
+        </div>
+        <div>
+          <div class="menu-category-label">Beef Burgers</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Mexican Flaming Hot</div><div class="menu-item-desc">Beef patty, caramelized onions, spicy sauce, crushed flaming cheetos</div></div><div class="menu-item-price">Rs. 970</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Paris Bistro</div><div class="menu-item-desc">Beef patty, onion rings, spicy sauce, rocket leaves for elegance</div></div><div class="menu-item-price">Rs. 850</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Cairo Craze</div><div class="menu-item-desc">Grilled beef, cucumber, jalapenos, honey mustard sauce</div></div><div class="menu-item-price">Rs. 850</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Philli Cheesy Steak Burger</div></div><div class="menu-item-price">Rs. 1,950</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAST FOOD -->
+    <div class="menu-section" id="fastfood">
+      <div class="menu-section-title">Fast Food Style</div>
+      <div class="menu-section-subtitle">Quick, bold and satisfying</div>
+      <div class="menu-grid">
+        <div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Crispy Chicken Broasted — Injected</div><div class="menu-item-desc">Marinated and injected for deep flavour. Coleslaw, garlic dip and fries. Leg / Chest</div></div><div class="menu-item-price">Rs. 650 / 750</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Crispy Chicken Broasted — Plain</div><div class="menu-item-desc">Leg / Chest</div></div><div class="menu-item-price">Rs. 650 / 750</div></div>
+        </div>
+        <div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Grilled Club Sandwich</div></div><div class="menu-item-price">Rs. 750</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Grilled BBQ Sandwich</div></div><div class="menu-item-price">Rs. 750</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAKISTANI -->
+    <div class="menu-section" id="pakistani">
+      <div class="menu-section-title">A Taste of Home</div>
+      <div class="menu-section-subtitle">Pakistan Cuisine</div>
+      <div class="menu-grid">
+        <div>
+          <div class="menu-category-label">Handis & Karahis</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Butter Chicken Handi (Boneless)</div><div class="menu-item-desc">Half / Full</div></div><div class="menu-item-price">Rs. 1,400 / 2,700</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">White Karahi — Chicken</div><div class="menu-item-desc">Creamy, yoghurt and cream base. Half / Full</div></div><div class="menu-item-price">Rs. 1,300 / 2,500</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">White Karahi — Mutton</div><div class="menu-item-desc">Half / Full</div></div><div class="menu-item-price">Rs. 2,050 / 3,950</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Koila Karahi — Chicken</div><div class="menu-item-desc">Smoky, spiced gravy with green chillies. Half / Full</div></div><div class="menu-item-price">Rs. 1,300 / 2,500</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Koila Karahi — Mutton</div><div class="menu-item-desc">Half / Full</div></div><div class="menu-item-price">Rs. 2,050 / 3,950</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Peshawari Karahi — Chicken</div><div class="menu-item-desc">Minimal spice, highlighting natural meat flavour. Half / Full</div></div><div class="menu-item-price">Rs. 1,300 / 2,500</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Peshawari Karahi — Mutton</div><div class="menu-item-desc">Half / Full</div></div><div class="menu-item-price">Rs. 2,050 / 3,950</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Paneer Reshmi Handi</div><div class="menu-item-desc">Boneless chicken & paneer in yoghurt cream with cashews. Half / Full</div></div><div class="menu-item-price">Rs. 1,300 / 2,500</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Qeema Karahi</div><div class="menu-item-desc">Minced beef, onions, tomatoes, aromatic spices. Half / Full</div></div><div class="menu-item-price">Rs. 1,600 / 3,000</div></div>
+        </div>
+        <div>
+          <div class="menu-category-label">Grills & Specialties</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Brain Masala</div><div class="menu-item-desc">Tender goat brain in onions, ginger, garlic and spices, finished with fresh cilantro</div></div><div class="menu-item-price">Rs. 1,250</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chatpati Chops</div><div class="menu-item-desc">Marinated mutton chops with tangy chutney and salad</div></div><div class="menu-item-price">Rs. 1,650</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chatkhara Tikka</div><div class="menu-item-desc">Zesty marinated chicken, grilled to perfection. Leg / Chest</div></div><div class="menu-item-price">Rs. 480 / 540</div></div>
+
+          <div class="menu-category-label" style="margin-top:36px">Salads & Accompaniments</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">All Season Salad</div><div class="menu-item-desc">Fresh vibrant vegetables with light dressing</div></div><div class="menu-item-price">Rs. 100</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Green Raita</div></div><div class="menu-item-price">Rs. 100</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Garlic Chutney</div></div><div class="menu-item-price">Rs. 100</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Tamarind Chutney</div></div><div class="menu-item-price">Rs. 100</div></div>
+
+          <div class="menu-category-label" style="margin-top:36px">Tandoor</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Tandoori Naan</div></div><div class="menu-item-price">Rs. 50</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Garlic Naan</div></div><div class="menu-item-price">Rs. 100</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chapati</div></div><div class="menu-item-price">Rs. 30</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Puri Paratha</div></div><div class="menu-item-price">Rs. 120</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHINESE -->
+    <div class="menu-section" id="chinese">
+      <div class="menu-section-title">Where Flame Meets Flavour</div>
+      <div class="menu-section-subtitle">Chinese Cuisine & Pasta</div>
+      <div class="menu-grid">
+        <div>
+          <div class="menu-category-label">Chinese Cuisine</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chicken Manchurian</div><div class="menu-item-desc">Crispy chicken, savory sauce, steamed veggies with steam rice</div></div><div class="menu-item-price">Rs. 850</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chicken Kung Pao</div><div class="menu-item-desc">Marinated chicken, roasted peanuts, chili peppers with rice</div></div><div class="menu-item-price">Rs. 850</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chicken Shashlic</div><div class="menu-item-desc">Grilled with onions, bell peppers and tomatoes</div></div><div class="menu-item-price">Rs. 850</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chicken Honey Garlic</div><div class="menu-item-desc">Glazed in rich honey-garlic sauce with steamed vegetables and rice</div></div><div class="menu-item-price">Rs. 900</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Black Pepper Chicken</div></div><div class="menu-item-price">Rs. 900</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Egg Fried Rice</div></div><div class="menu-item-price">Rs. 650</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Vegetable Fried Rice</div><div class="menu-item-desc">Stir-fried vegetables, rice and spices</div></div><div class="menu-item-price">Rs. 600</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Garlic Fried Rice</div><div class="menu-item-desc">Fragrant garlic, scrambled eggs and soy sauce</div></div><div class="menu-item-price">Rs. 500</div></div>
+        </div>
+        <div>
+          <div class="menu-category-label">Pasta</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Alfredo Pasta</div><div class="menu-item-desc">Fettuccine with cream, butter, milk and cheese</div></div><div class="menu-item-price">Rs. 1,100</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Penne Arrabbiata</div><div class="menu-item-desc">Grilled chicken, rich tomato garlic herb sauce</div></div><div class="menu-item-price">Rs. 1,000</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chicken Chow Mein</div><div class="menu-item-desc">Stir-fried noodles with chicken, carrots, cabbage, bell peppers</div></div><div class="menu-item-price">Rs. 1,100</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTINENTAL -->
+    <div class="menu-section" id="continental">
+      <div class="menu-section-title">Taste the Best of Continental</div>
+      <div class="menu-section-subtitle">Steaks & Grilled Chicken</div>
+      <p style="font-family:var(--font-serif);color:var(--white-dim);font-size:16px;font-weight:300;margin-bottom:40px;font-style:italic">All steaks served with onion rings and sautéed vegetables. Additional side lines charged separately.</p>
+      <div class="menu-grid">
+        <div>
+          <div class="menu-category-label">Beef Steaks</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Mushroom Steak</div><div class="menu-item-desc">Grilled beef in rich mushroom gravy with sautéed mushrooms and herbs</div></div><div class="menu-item-price">Rs. 1,950</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Tarragon Steak</div><div class="menu-item-desc">Subtle fresh tarragon with a hint of garlic butter</div></div><div class="menu-item-price">Rs. 1,950</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Jalapeno Steak</div><div class="menu-item-desc">Spicy jalapeno kick with garlic butter</div></div><div class="menu-item-price">Rs. 1,950</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Black Pepper Steak</div><div class="menu-item-desc">Smothered in rich black pepper sauce with sautéed onions</div></div><div class="menu-item-price">Rs. 1,950</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Demi Glaze Steak</div><div class="menu-item-desc">Pan-seared beef with rich demi-glace, deep caramelised flavours</div></div><div class="menu-item-price">Rs. 1,950</div></div>
+
+          <div class="menu-category-label" style="margin-top:36px">Side Lines</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Sautéed Vegetables</div></div><div class="menu-item-price">Rs. 100</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Onion Rings</div></div><div class="menu-item-price">Rs. 100</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Mash Potato</div></div><div class="menu-item-price">Rs. 100</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Butter Rice</div></div><div class="menu-item-price">Rs. 100</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">French Fries</div></div><div class="menu-item-price">Rs. 100</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Extra Sauce</div></div><div class="menu-item-price">Rs. 100 each</div></div>
+        </div>
+        <div>
+          <div class="menu-category-label">Grilled Chicken</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Mushroom Chicken</div><div class="menu-item-desc">Sautéed mushrooms and onions in creamy sauce</div></div><div class="menu-item-price">Rs. 1,450</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Tarragon Chicken</div><div class="menu-item-desc">Chicken tarragon in a creamy sauce</div></div><div class="menu-item-price">Rs. 1,450</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Jalapeno Chicken</div><div class="menu-item-desc">Grilled chicken breast infused with spicy jalapeno</div></div><div class="menu-item-price">Rs. 1,550</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Black Pepper Chicken</div><div class="menu-item-desc">Aromatic spices, grilled to perfection with savory black pepper sauce</div></div><div class="menu-item-price">Rs. 1,550</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Demi Glaze Chicken</div><div class="menu-item-desc">Pan-seared with rich demi-glace, deep caramelised flavours</div></div><div class="menu-item-price">Rs. 1,450</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHEF'S SPECIALS -->
+    <div class="menu-section" id="specials">
+      <div class="menu-section-title">Our Signatures</div>
+      <div class="menu-section-subtitle">Chef's Specials by Chef Shahla Shahid</div>
+      <div style="max-width:680px">
+        <div class="menu-item-row" style="background:rgba(201,168,76,0.04);border:1px solid var(--border);padding:20px 24px;margin-bottom:2px">
+          <div><div class="menu-item-name">Chargah Platter</div><div class="menu-item-desc">Whole chicken, yakhni rice, salad and raita sprinkled with fresh olives and nuts</div></div>
+          <div class="menu-item-price">Rs. 5,000</div>
+        </div>
+        <div class="menu-item-row" style="background:rgba(201,168,76,0.04);border:1px solid var(--border);padding:20px 24px;margin-bottom:2px">
+          <div><div class="menu-item-name">Chicken Yakhni Pulao</div><div class="menu-item-desc">Per person</div></div>
+          <div class="menu-item-price">Rs. 500</div>
+        </div>
+        <div class="menu-item-row" style="background:rgba(201,168,76,0.04);border:1px solid var(--border);padding:20px 24px;margin-bottom:24px">
+          <div><div class="menu-item-name">Chicken Biryani</div><div class="menu-item-desc">Per person</div></div>
+          <div class="menu-item-price">Rs. 500</div>
+        </div>
+        <div style="border:1px solid var(--border);padding:32px;background:rgba(201,168,76,0.03)">
+          <div class="menu-category-label">Available on Pre-Order</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px 32px;margin-bottom:24px">
+            <div class="menu-item-name" style="font-size:17px">Qorma</div>
+            <div class="menu-item-name" style="font-size:17px">Paya</div>
+            <div class="menu-item-name" style="font-size:17px">Nihari</div>
+            <div class="menu-item-name" style="font-size:17px">Kunna</div>
+          </div>
+          <div style="border-top:1px solid var(--border);padding-top:20px;font-family:var(--font-serif);font-size:16px;color:var(--gold);font-style:italic;text-align:center">
+            Catering available on pre-orders for gatherings — contact us to arrange.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DRINKS -->
+    <div class="menu-section" id="drinks">
+      <div class="menu-section-title">Sip & Savour</div>
+      <div class="menu-section-subtitle">Chillers & Hot Drinks</div>
+      <div class="menu-grid">
+        <div>
+          <div class="menu-category-label">Chillers</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Water</div></div><div class="menu-item-price">Rs. 100 / 150</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Soft Drink</div></div><div class="menu-item-price">Rs. 150</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Mint Lemonade</div></div><div class="menu-item-price">Rs. 350</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Pina Colada</div></div><div class="menu-item-price">Rs. 400</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Mint Margarita</div></div><div class="menu-item-price">Rs. 400</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Fresh Lime</div></div><div class="menu-item-price">Rs. 350</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Dalgona Coffee</div></div><div class="menu-item-price">Rs. 550</div></div>
+        </div>
+        <div>
+          <div class="menu-category-label">Hot Drinks</div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Cappuccino</div></div><div class="menu-item-price">Rs. 400</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Chai</div></div><div class="menu-item-price">Rs. 150</div></div>
+          <div class="menu-item-row"><div><div class="menu-item-name">Green Tea</div></div><div class="menu-item-price">Rs. 100</div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ORDER CTA -->
+<section style="background:var(--black);border-top:1px solid var(--border);padding:80px 0;text-align:center">
+  <div class="container">
+    <span class="eyebrow">Ready to Order?</span>
+    <h2 class="section-title" style="margin-bottom:12px">Order via WhatsApp</h2>
+    <p class="section-sub" style="margin:0 auto 36px;text-align:center">For takeaway orders and reservations, message us directly on WhatsApp and we'll confirm within minutes.</p>
+    <a href="https://wa.me/923371248003?text=Hello%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" class="btn btn-gold">Order on WhatsApp</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo.jpg" alt="The Curious Restaurant" />
+        <p>Where every meal is a masterpiece. Fine dining, takeaway and catering by Chef Shahla Shahid.</p>
+        <div class="footer-tagline">The Way You Love It</div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <div class="f-info">Monday – Sunday</div>
+        <div class="f-info">6:30 PM — 1:30 AM</div>
+      </div>
+      <div class="footer-col">
+        <h4>Find Us</h4>
+        <div class="f-info">RV Tower, 1st Floor, Plot 246<br>Commercial Lane 23, Precinct 10A<br>Bahria Town, Karachi</div>
+        <div class="f-info" style="margin-top:12px"><a href="tel:03371248003" style="color:var(--gold)">0337 1248003</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 The Curious Restaurant. All rights reserved.</span>
+      <span>By Chef Shahla Shahid</span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
